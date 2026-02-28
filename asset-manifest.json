@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/personal-website-workshop/static/css/main.fe635a86.css",
+    "main.js": "/personal-website-workshop/static/js/main.ea648dbd.js",
+    "static/js/453.fd65e502.chunk.js": "/personal-website-workshop/static/js/453.fd65e502.chunk.js",
+    "index.html": "/personal-website-workshop/index.html",
+    "main.fe635a86.css.map": "/personal-website-workshop/static/css/main.fe635a86.css.map",
+    "main.ea648dbd.js.map": "/personal-website-workshop/static/js/main.ea648dbd.js.map",
+    "453.fd65e502.chunk.js.map": "/personal-website-workshop/static/js/453.fd65e502.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fe635a86.css",
+    "static/js/main.ea648dbd.js"
+  ]
+}
